@@ -5,6 +5,17 @@ All notable changes to Agent Relay will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased - Minor]
+
+### Added
+
+- `@agent-relay/server`: Added full-stack Express + WebSocket workspace server with SQLite (`node:sqlite`) and PostgreSQL (`pg`) persistence, workspace isolation, credential redaction, and Relaycast `/v1/*` compatibility routes.
+- `@agent-relay/server`: Implemented **Smart Context Transfer** (`smart-context/`) with structured Zod-validated context generation, incremental chunking for long histories, prompt-injection fencing, secret redaction, editing, versioning, idempotency, retry, and `delivered` vs `acknowledged` vs `processed` state separation.
+- `@agent-relay/server`: Implemented **Smart Agent Recommendation** (`smart-recommendation/`) with persistent `agent_capabilities` profiles, hybrid weighted suitability scoring (normalizing missing performance/cost metrics), permission/availability filtering, top-3 ranked explanations, manual override, and outcome feedback tracking.
+- `@agent-relay/server`: Added provider-independent AI abstraction (`ai/`) supporting Gemini, OpenAI, Anthropic, Ollama, and an explicitly labeled deterministic fallback provider.
+- `@agent-relay/web`: Implemented high-fidelity replica of the official `https://agentrelay.com/` public pages (`/`, `/docs/:slug`, `/download`, `/brand`, `/login`) and integrated the reconstructed `/workspace` application with `# sessions-api` thread view, session sharing switches, agent roster, tasks/handoffs, search (`⌘K`), settings, and native Smart Agent Recommendation + Smart Context Transfer workflows.
+- `tests/`: Added unit, integration, regression, Playwright visual parity (`tests/e2e/visual-parity.e2e.mjs`), and Playwright workspace UI E2E suites (`tests/e2e/ui.e2e.mjs`), plus `ORIGINAL_APP_ANALYSIS.md`, `FEATURE_PARITY_CHECKLIST.md`, `ARCHITECTURE.md`, `API_DOCUMENTATION.md`, and `TEST_REPORT.md`.
+
 ## [Unreleased - Patch]
 
 ### Fixed

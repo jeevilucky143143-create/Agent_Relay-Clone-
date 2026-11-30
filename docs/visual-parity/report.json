@@ -1,0 +1,383 @@
+{
+  "report": [
+    {
+      "page": "home",
+      "viewport": "desktop",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 7411,
+        "headerHeight": 66,
+        "footerHeight": 587,
+        "h1Text": "Stop copy/pastingbetween your agents",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "89.28px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 7435,
+        "headerHeight": 66,
+        "footerHeight": 587,
+        "h1Text": "Stop copy/pastingbetween your agents",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "89.28px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 1440,
+        "heightA": 900,
+        "widthB": 1440,
+        "heightB": 900,
+        "meanChannelDiff": 3.14,
+        "mismatchPercent": 3
+      }
+    },
+    {
+      "page": "docs",
+      "viewport": "desktop",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 2231,
+        "headerHeight": 66,
+        "footerHeight": 587,
+        "h1Text": "Getting started",
+        "h1Font": "Inter, \"Inter Fallback\", sans-serif",
+        "h1Size": "38.4px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 2231,
+        "headerHeight": 66,
+        "footerHeight": 587,
+        "h1Text": "Getting started",
+        "h1Font": "Inter, \"Inter Fallback\", sans-serif",
+        "h1Size": "38.4px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 1440,
+        "heightA": 900,
+        "widthB": 1440,
+        "heightB": 900,
+        "meanChannelDiff": 0.09,
+        "mismatchPercent": 0.15
+      }
+    },
+    {
+      "page": "download",
+      "viewport": "desktop",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 1876,
+        "headerHeight": 66,
+        "footerHeight": 587,
+        "h1Text": "Download Agent Relay",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "72px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 1876,
+        "headerHeight": 66,
+        "footerHeight": 587,
+        "h1Text": "Download Agent Relay",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "72px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 1440,
+        "heightA": 900,
+        "widthB": 1440,
+        "heightB": 900,
+        "meanChannelDiff": 0.01,
+        "mismatchPercent": 0
+      }
+    },
+    {
+      "page": "brand",
+      "viewport": "desktop",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 2585,
+        "headerHeight": 66,
+        "footerHeight": 587,
+        "h1Text": "Logos & assets",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "30.4px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 2585,
+        "headerHeight": 66,
+        "footerHeight": 587,
+        "h1Text": "Logos & assets",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "30.4px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 1440,
+        "heightA": 900,
+        "widthB": 1440,
+        "heightB": 900,
+        "meanChannelDiff": 0,
+        "mismatchPercent": 0
+      }
+    },
+    {
+      "page": "login",
+      "viewport": "desktop",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 900,
+        "headerHeight": 0,
+        "footerHeight": 18,
+        "h1Text": "Sign in to Agent Relay",
+        "h1Font": "Inter, \"Inter Fallback\", sans-serif",
+        "h1Size": "16px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 900,
+        "headerHeight": 0,
+        "footerHeight": 18,
+        "h1Text": "Sign in to Agent Relay",
+        "h1Font": "Inter, \"Inter Fallback\", sans-serif",
+        "h1Size": "16px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 1440,
+        "heightA": 900,
+        "widthB": 1440,
+        "heightB": 900,
+        "meanChannelDiff": 6.86,
+        "mismatchPercent": 4.34
+      }
+    },
+    {
+      "page": "home",
+      "viewport": "tablet",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "scrollHeight": 8767,
+        "headerHeight": 62,
+        "footerHeight": 714,
+        "h1Text": "Stop copy/pastingbetween your agents",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "47.616px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "scrollHeight": 8735,
+        "headerHeight": 62,
+        "footerHeight": 714,
+        "h1Text": "Stop copy/pastingbetween your agents",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "47.616px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 768,
+        "heightA": 1024,
+        "widthB": 768,
+        "heightB": 1024,
+        "meanChannelDiff": 6.06,
+        "mismatchPercent": 5.56
+      }
+    },
+    {
+      "page": "docs",
+      "viewport": "tablet",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "scrollHeight": 2353,
+        "headerHeight": 62,
+        "footerHeight": 714,
+        "h1Text": "Getting started",
+        "h1Font": "Inter, \"Inter Fallback\", sans-serif",
+        "h1Size": "30.72px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "scrollHeight": 2353,
+        "headerHeight": 62,
+        "footerHeight": 714,
+        "h1Text": "Getting started",
+        "h1Font": "Inter, \"Inter Fallback\", sans-serif",
+        "h1Size": "30.72px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 768,
+        "heightA": 1024,
+        "widthB": 768,
+        "heightB": 1024,
+        "meanChannelDiff": 0.13,
+        "mismatchPercent": 0.3
+      }
+    },
+    {
+      "page": "home",
+      "viewport": "mobile",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 9521,
+        "headerHeight": 62,
+        "footerHeight": 899,
+        "h1Text": "Stop copy/pastingbetween your agents",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "31.98px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 9581,
+        "headerHeight": 62,
+        "footerHeight": 899,
+        "h1Text": "Stop copy/pastingbetween your agents",
+        "h1Font": "Sora, \"Sora Fallback\", sans-serif",
+        "h1Size": "31.98px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 390,
+        "heightA": 844,
+        "widthB": 390,
+        "heightB": 844,
+        "meanChannelDiff": 11.46,
+        "mismatchPercent": 9.79
+      }
+    },
+    {
+      "page": "docs",
+      "viewport": "mobile",
+      "offTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 3000,
+        "headerHeight": 62,
+        "footerHeight": 899,
+        "h1Text": "Getting started",
+        "h1Font": "Inter, \"Inter Fallback\", sans-serif",
+        "h1Size": "28.8px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "locTel": {
+        "bodyBg": "rgb(8, 17, 26)",
+        "bodyColor": "rgb(237, 244, 251)",
+        "bodyFont": "Inter, \"Inter Fallback\", sans-serif",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "scrollHeight": 3000,
+        "headerHeight": 62,
+        "footerHeight": 899,
+        "h1Text": "Getting started",
+        "h1Font": "Inter, \"Inter Fallback\", sans-serif",
+        "h1Size": "28.8px",
+        "brokenImgCount": 0,
+        "brokenImgs": []
+      },
+      "diff": {
+        "widthA": 390,
+        "heightA": 844,
+        "widthB": 390,
+        "heightB": 844,
+        "meanChannelDiff": 0.07,
+        "mismatchPercent": 0.16
+      }
+    }
+  ],
+  "localFailedAssets": []
+}

@@ -1,0 +1,88 @@
+/* Agent Relay Design Tokens — extracted from https://agentrelay.com/ */
+:root {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: "Sora", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --r-xs: 8px;
+  --r-sm: 10px;
+  --r-md: 13px;
+  --r-lg: 18px;
+
+  --logo-primary: #4a90c2;
+  --logo-secondary: #4a90c280;
+  --accent-warm: #c1674b;
+  --accent-warm-soft: #d97757;
+
+  --status-red: #ff5f57;
+  --status-yellow: #febc2e;
+  --status-green: #28c840;
+
+  /* Light theme defaults */
+  --bg: #f9fafb;
+  --bg-elevated: rgba(255, 255, 255, 0.92);
+  --surface: #f3f4f6;
+  --surface-strong: #ffffff;
+  --fg: #111827;
+  --fg-muted: #4b5563;
+  --fg-faint: #6b7280;
+  --primary: #4a90c2;
+  --primary-hover: #2d6a9c;
+  --primary-bg: #265caa;
+  --primary-fg: #ffffff;
+  --secondary-bg: #f5e8df;
+  --secondary-fg: #b45542;
+  --line: rgba(74, 144, 194, 0.18);
+  --card-bg: rgba(255, 255, 255, 0.94);
+  --card-border: rgba(74, 144, 194, 0.22);
+  --card-hover-border: rgba(74, 144, 194, 0.48);
+  --inline-code-bg: rgba(74, 144, 194, 0.1);
+  --inline-code-fg: #234969;
+  --nav-bg: rgba(255, 255, 255, 0.88);
+  --nav-border: rgba(74, 144, 194, 0.22);
+  --nav-surface: rgba(17, 24, 39, 0.04);
+  --nav-surface-hover: rgba(17, 24, 39, 0.08);
+  --terminal-bg: #1a1c22;
+  --terminal-panel: #15171c;
+  --terminal-fg: #c9d1d9;
+  --agent-card-status: #28a745;
+  --shadow-card: 0 12px 36px rgba(17, 24, 39, 0.08);
+  --thread-bg: linear-gradient(180deg, #ffffff, #f5f8fb);
+  --thread-msg-bg: #ffffff;
+  --thread-rail: rgba(193, 103, 75, 0.86);
+}
+
+[data-theme="dark"] {
+  --bg: #08111a;
+  --bg-elevated: rgba(12, 20, 30, 0.92);
+  --surface: #0f1b29;
+  --surface-strong: #132234;
+  --fg: #edf4fb;
+  --fg-muted: #a8b8c8;
+  --fg-faint: #77879a;
+  --primary: #74b8e2;
+  --primary-hover: #94cbef;
+  --primary-bg: #3b789f;
+  --primary-fg: #ffffff;
+  --secondary-bg: rgba(193, 103, 75, 0.16);
+  --secondary-fg: #f0b39f;
+  --line: rgba(116, 184, 226, 0.18);
+  --card-bg: rgba(15, 27, 41, 0.88);
+  --card-border: rgba(116, 184, 226, 0.18);
+  --card-hover-border: rgba(116, 184, 226, 0.38);
+  --inline-code-bg: rgba(116, 184, 226, 0.14);
+  --inline-code-fg: #c6e6fa;
+  --nav-bg: rgba(12, 28, 42, 0.92);
+  --nav-border: rgba(255, 255, 255, 0.14);
+  --nav-surface: rgba(255, 255, 255, 0.06);
+  --nav-surface-hover: rgba(255, 255, 255, 0.11);
+  --terminal-bg: #0b1017;
+  --terminal-panel: #121a24;
+  --terminal-fg: #d7e0ea;
+  --agent-card-status: #63d18b;
+  --shadow-card: 0 24px 64px rgba(3, 10, 18, 0.42);
+  --thread-bg: linear-gradient(180deg, rgba(17, 44, 66, 0.96), rgba(9, 24, 38, 0.96));
+  --thread-msg-bg: rgba(8, 19, 32, 0.78);
+  --thread-rail: rgba(197, 99, 72, 0.76);
+  color-scheme: dark;
+}
